@@ -1,0 +1,50 @@
+body {
+  background: #eef2f9;
+  color: #1d2840;
+  font-family: Mukta, sans-serif;
+  font-size: 1.15rem;
+}
+.top {
+  background: #1f3a93;
+  color: #fff;
+}
+.btn {
+  font-weight: 700;
+  min-height: 52px;
+}
+.btn-primary {
+  --bs-btn-bg: #1f3a93;
+  --bs-btn-border-color: #1f3a93;
+}
+.panel {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+}
+.ticket {
+  background: #fff;
+  border-left: 8px solid #f2a900;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.scene {
+  height: 260px;
+}
+.bill {
+  display: none;
+}
+@media print {
+  body {
+    background: #fff;
+  }
+  .screen {
+    display: none;
+  }
+  .bill {
+    display: block;
+    width: 72mm;
+    font-size: 13px;
+    color: #000;
+  }
+}
